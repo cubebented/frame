@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm --version)",
+      "Bash(ls \"C:/Users/cube/Downloads/Frame/node_modules/.bin/vite\"*)",
+      "Bash(lsof -i :8787)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 42776)",
+      "Bash(cat /c/Users/cube/Downloads/Frame/server/src/prompts/*.ts)",
+      "Bash(cat /c/Users/cube/Downloads/Frame/server/src/prompts/*.js)",
+      "Bash(npm run:*)",
+      "Bash(npm install:*)",
+      "Bash(python3 -c \":*)",
+      "Bash(curl -s -X POST http://localhost:8787/api/auth/register -H \"Content-Type: application/json\" -d '{\"\"\"\"username\"\"\"\":\"\"\"\"testuser\"\"\"\",\"\"\"\"email\"\"\"\":\"\"\"\"test@example.com\"\"\"\",\"\"\"\"password\"\"\"\":\"\"\"\"password123\"\"\"\"}')"
+    ]
+  }
+}

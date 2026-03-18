@@ -1,0 +1,46 @@
+:root {
+  /* Typography */
+  --font-sans: "Inter", -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Lora", "Georgia", serif;
+  --font-mono: "SFMono-Regular", "Consolas", "Liberation Mono", monospace;
+
+  /* ── Dark blue-slate palette ── */
+
+  /* Backgrounds */
+  --bg-app:       #0f1219;   /* deep navy-slate */
+  --bg-sidebar:   #090c13;   /* darker sidebar */
+  --bg-panel:     #0f1219;   /* main panel, same as app */
+  --bg-panel-rgb: 15, 18, 25; /* for rgba usage */
+  --bg-surface:   #161a24;   /* elevated surfaces, cards */
+  --bg-user:      #141820;   /* user bubble — close to app bg */
+  --bg-composer:  #141820;   /* input area */
+  --bg-hover:     rgba(255, 255, 255, 0.04);
+  --bg-active:    rgba(255, 255, 255, 0.07);
+  --bg-accent:    #4a6490;   /* muted steel blue */
+  --bg-accent-hover: #3d5680;
+
+  /* Text */
+  --text-primary:   #e1e7f5;
+  --text-secondary: #8892a8;
+  --text-tertiary:  #4a5168;
+  --text-on-accent: #ffffff;
+
+  /* Borders */
+  --border:        rgba(255, 255, 255, 0.055);
+  --border-strong: rgba(255, 255, 255, 0.10);
+  --border-focus:  rgba(74, 100, 144, 0.5);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.5);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;
+
+  /* Motion */
+  --duration: 140ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
